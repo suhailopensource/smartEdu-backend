@@ -1,0 +1,40 @@
+{
+  "name": "smartedu-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "main": "nodemon src/index.js",
+    "seed": "node src/utils/seeder.js",
+    "seed:demo": "node src/utils/seed-demo-data.js",
+    "ml:train": "node src/ml/train.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/smartedu.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/example/smartedu/issues"
+  },
+  "homepage": "https://github.com/example/smartedu#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "imagekit": "^6.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "ml-kmeans": "^7.0.0",
+    "mongodb": "^7.0.0",
+    "mongoose": "^8.18.1",
+    "multer": "^2.0.2",
+    "nodemon": "^3.1.10",
+    "razorpay": "^2.9.6"
+  }
+}
